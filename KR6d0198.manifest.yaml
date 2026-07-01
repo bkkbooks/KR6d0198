@@ -1,0 +1,53 @@
+canonical_identifier: bkk:krp/KR6d0198/v1
+canonical_location: https://kanripo.org/bkk/KR6d0198/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 天台智者大師齋忌禮讚文
+  identifiers:
+    alt_id:
+    - T46n1948
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T46/T46n1948.xml
+    old_id: T46n1948
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0198_000.yaml, hash: 'sha256:a82c8450fd0390c6820368260645d0bc1f46bc4ddd7e7d5d3c305e8e2024d744'}
+  - {seq: 1, filename: KR6d0198_001.yaml, hash: 'sha256:8e579768bde90a307dbc340fe9731cf4a01dd1f89fd2a12ef76f3ad0dba73105'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0198_000.markers.yaml, hash: 'sha256:112b8f51d7bc5fc5e398933af22c5527c36cfe45962c99eff3c99fd91d734d74'}
+  - {seq: 1, role: markers, filename: assets/KR6d0198_001.markers.yaml, hash: 'sha256:b83d429a68ce5aa99b42b2398b2a8083a4a0eb30ce53fb8439eaeef3e8f2ce9c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6d0198_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 天台智者大師齋忌禮讚由序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0198_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2217
+  label: 天台智者大師齋忌禮讚文
+  type: juan
+  level: 1
+hash: sha256:5100d9565953e1687893d8c29cad8cf77a31fc334bbc38d9d5f8db95196f08c3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
