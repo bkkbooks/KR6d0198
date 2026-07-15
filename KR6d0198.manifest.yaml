@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6d0198/v1
 canonical_location: https://kanripo.org/bkk/KR6d0198/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 天台智者大師齋忌禮讚文
   identifiers:
@@ -21,11 +21,11 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6d0198_000.yaml, hash: 'sha256:c6cd8f29adcc787a7a886e296217df8ff866b7a3e6297bd583d1faccb61b20bd'}
-  - {seq: 1, filename: KR6d0198_001.yaml, hash: 'sha256:de86c3ebf8f9db6aee821b7926fb4228e4e7504c354c3f513e311bfcc17cef69'}
+  - {seq: 0, filename: KR6d0198_000.yaml, hash: 'sha256:1dbe8e03966d8f5ea6115c7f256b51d02d2b18cf2379d66c26a70202769a0f50'}
+  - {seq: 1, filename: KR6d0198_001.yaml, hash: 'sha256:aaeb3ff1c9cbca3b487ffe7c5e875d2cdcace484b24e928588d1a1d72bc69158'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0198_000.markers.yaml, hash: 'sha256:ec203002c8b0ffeef8c6e3831e6eb04788658e9267fd6c2f73d39d784493730e'}
-  - {seq: 1, role: markers, filename: assets/KR6d0198_001.markers.yaml, hash: 'sha256:06aa68d23fac0367713853fad7a1e0ee53a2edbb36791602200fb00ca736c620'}
+  - {seq: 0, role: markers, filename: assets/KR6d0198_000.markers.yaml, hash: 'sha256:12e7f57f1c9c84a8887c82251f82a9beffea88ee2a951b83760bc1d02343db63'}
+  - {seq: 1, role: markers, filename: assets/KR6d0198_001.markers.yaml, hash: 'sha256:764626c3974d2452c5df3c56c748d8babe3a6ca73089926a74d857405376974b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -47,4 +47,7 @@ table_of_contents:
   label: 天台智者大師齋忌禮讚文
   type: juan
   level: 1
-hash: sha256:3b0286c9690cc029fd0e50ac102437af995d9ad867a04ab8936a4eca83376431
+hash: sha256:bd7443d229cdb65cb97d9b8bfebead8c30354f93cbdbdd732bc8099413de8fd4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
