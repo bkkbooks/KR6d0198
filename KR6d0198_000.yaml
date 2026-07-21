@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6d0198/t/v1/juan/0
 seq: 0
-front:
+body:
   text: 天台智者大師齋忌禮讚由序宋天竺寺慈雲大師遵式述余嘗見諸處傳山門教迹或當大師遠忌追慕修齋皆闕其修禮之法今著數偈略用伸仰夫內心寂照功成入位外則神通説法應乎群緣故生化始終凡十二偈實統智定之用耳雖於別傳少有不次蓋別樹一場次第之意初二偈三昧降魔次説法華又次説止觀淨名涅槃放生施戒皆如次也沒後靈感一偈難盡芳猷他方之身請護遺教洎五悔合十七偈觀者無嫌辭近理寡聊備其以時追想之誠耳或略可濟用稱唱之時宜須鄭重必希感召永蔭教門目為智者齋忌禮讚文云爾
   hash: sha256:8948a631a12bf1c7a87861bb350a231016c5d21d8ac8471bc773ce23855c8cc7
   markers:
   - {type: 序, offset: 0, content: 天台智者大師齋忌禮讚由序, id: KR6d0198_T_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 天台智者大師齋忌禮讚文
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T46/T46n1948.xml
     old_id: T46n1948
-hash: sha256:1dbe8e03966d8f5ea6115c7f256b51d02d2b18cf2379d66c26a70202769a0f50
+hash: sha256:859ba74569167cc890abe6c2ff32fb851a33e56b30276d7b12140a40502326bc

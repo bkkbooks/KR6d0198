@@ -19,17 +19,17 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6d0198_000-T.yaml, hash: 'sha256:c6cd8f29adcc787a7a886e296217df8ff866b7a3e6297bd583d1faccb61b20bd'}
+  - {seq: 0, filename: KR6d0198_000-T.yaml, hash: 'sha256:42e44517e174ec28eaba66cd54186dd445ba152671380d606d6650110a9062cb'}
   - {seq: 1, filename: KR6d0198_001-T.yaml, hash: 'sha256:de86c3ebf8f9db6aee821b7926fb4228e4e7504c354c3f513e311bfcc17cef69'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0198_000-T.markers.yaml, hash: 'sha256:a4f44a80bb8d65fefc1dd94eae919ce080514d1490771cd832efa93e181f15d3'}
+  - {seq: 0, role: markers, filename: assets/KR6d0198_000-T.markers.yaml, hash: 'sha256:727316d9a5a7ad8f2f43a705eaef723544cb9b372a0f4aec674124d0d14abd5c'}
   - {seq: 1, role: markers, filename: assets/KR6d0198_001-T.markers.yaml, hash: 'sha256:b4944766a20e39060232e74db275cb42fb0be06eaeaacd9c54df368266795314'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6d0198_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 天台智者大師齋忌禮讚由序
@@ -45,4 +45,4 @@ table_of_contents:
   label: 天台智者大師齋忌禮讚文
   type: juan
   level: 1
-hash: sha256:0ddbc23ef4f1713b4a7c6595f886d66cf8d05803595ce73644e194830e7510df
+hash: sha256:19f93c4f4fa12100d998d87eaa9d99fb889da2f680107c2db7c89a2d959599a4
